@@ -19,7 +19,7 @@
 2. Открыть `index.html` в браузере (или запустить Live Server в VS Code).
 
 ## Опубликованная версия
-Сайт: https://username.github.io/portfolio/
+Сайт: https://Kdrisev.github.io/portfolio/
 
 ## Автор
-ФИО студента, группа ______.
+Дрищёв Кирилл Сергеевич, группа ПИЖ-б-о-26-2.
