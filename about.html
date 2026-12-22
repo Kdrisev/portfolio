@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О себе — Личный сайт</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css-additions.css">
+</head>
+<body>
+<div class="page-frame">
+
+  <!-- NAV SECTION -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <div class="nav-logo">my<span>.site</span></div>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Меню"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Хобби</a></li>
+        <li><a href="about.html">О себе</a></li>
+        <li><a href="sps.html">СПС</a></li>
+      </ul>
+    <button type="button" id="theme-toggle" class="theme-toggle" title="Сменить тему" aria-label="Сменить тему">🌙</button>
+</div>
+  </nav>
+  <!-- END NAV SECTION -->
+
+  <!-- HEADER SECTION -->
+  <header class="page-head">
+    <span class="kicker">// о себе</span>
+    <h1>Коротко обо мне</h1>
+    <p>Студент, игрок и человек, который любит командную работу — от учебных проектов до страйкбольных сценариев.</p>
+  </header>
+  <!-- END HEADER SECTION -->
+
+  <!-- MAIN SECTION -->
+  <main>
+    <h2>Учёба</h2>
+    <p>Я учусь в Северокавказском федеральном университете (СКФУ) в Ставрополе. Это большой и современный вуз, где у нас сильная техническая база и активная студенческая жизнь.</p>
+    <!-- БАЗОВЫЙ УРОВЕНЬ: показать/скрыть биографию -->
+    <div class="bio-block">
+      <button type="button" id="bio-toggle" class="btn-secondary">Показать больше</button>
+      <div id="bio-more" class="bio-more" hidden>
+        <p>Поступил в СКФУ после школы и почти сразу влился в студенческую тусовку: первые лабы, первые созвоны группы и первая ночная сборка проекта перед сдачей.</p>
+        <p>Параллельно с учёбой играю в страйкбол — там научился главному: план важен, но выигрывает тот, кто умеет быстро перестраиваться. Этот принцип работает и в коде, и в жизни.</p>
+        <p>Люблю инструменты, которые делают работу быстрее: Git, Docker, нормальный редактор и хороший плейлист.</p>
+      </div>
+    </div>
+
+    <ul class="checklist">
+      <li>Учусь вместе с одногруппниками — у нас дружная учебная команда</li>
+      <li>Осваиваю профильные дисциплины: математику, программирование, информатику</li>
+      <li>Делаю лабораторные и курсовые проекты вместе с друзьями</li>
+    </ul>
+
+    <!-- Требование лабы: таблица -->
+    <h2>Мои навыки</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Освоенные инструменты и технологии</caption>
+        <thead>
+          <tr>
+            <th>Навык</th>
+            <th>Уровень</th>
+            <th>Где применяю</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>C++</td>
+            <td>Уверенный</td>
+            <td>Лабораторные по программированию</td>
+          </tr>
+          <tr>
+            <td>Git</td>
+            <td>Уверенный</td>
+            <td>Ветки, коммиты, совместные проекты</td>
+          </tr>
+          <tr>
+            <td>Docker</td>
+            <td>Базовый</td>
+            <td>Сборка образов для лабораторных работ</td>
+          </tr>
+          <tr>
+            <td>HTML / CSS</td>
+            <td>Базовый</td>
+            <td>Этот сайт и лабораторные по вёрстке</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Чем я увлекаюсь</h2>
+    <p>Главное хобби — страйкбол, но и кроме него скучать не приходится.</p>
+    <ul>
+      <li>страйкбол</li>
+      <li>тактические игры</li>
+      <li>программирование</li>
+      <li>видеоигры</li>
+      <li>музыка</li>
+      <li>спорт</li>
+    </ul>
+
+    <h2>Планы</h2>
+    <p>Куда двигаюсь дальше.</p>
+    <ul class="checklist">
+      <li>Хорошо закрыть сессию и держать уровень</li>
+      <li>Развивать навыки программирования вне учебной программы</li>
+      <li>Собрать полноценное страйкбольное снаряжение и принять участие в большой сценарной игре</li>
+    </ul>
+
+    <h2>Немного о характере</h2>
+    <section class="grid auto">
+      <article class="card">
+        <span class="icon">💻</span>
+        <h3>Практичность</h3>
+        <p>Люблю доводить дело до конца: и лабу, и проект, и сцену в игре. Задача без решения меня скорее подстёгивает, чем пугает.</p>
+      </article>
+      <article class="card">
+        <span class="icon">🤝</span>
+        <h3>Командность</h3>
+        <p>Как в страйкболе, так и в учёбе: результат команды всегда сильнее результата одиночки. Уверен в этом на собственном опыте.</p>
+      </article>
+      <article class="card">
+        <span class="icon">🚀</span>
+        <h3>Люблю учиться</h3>
+        <p>Новые темы в университете воспринимаю как вызов. Чем сложнее раздел, тем интереснее его разобрать до конца.</p>
+      </article>
+      <article class="card">
+        <span class="icon">⚖️</span>
+        <h3>Баланс</h3>
+        <p>Учёба — да, но без увлечений и друзей она быстро выжигает. Страйкбол, прогулки и общение — моя «перезагрузка».</p>
+      </article>
+    </section>
+  </main>
+  <!-- END MAIN SECTION -->
+
+  <!-- FOOTER SECTION -->
+  <footer class="footer">
+    Сделано с ❤ · Северокавказский федеральный университет
+    <p class="clock-line">Текущее время: <span id="clock">--:--:--</span></p>
+  </footer>
+  <!-- END FOOTER SECTION -->
+
+</div>
+  <script src="script.js"></script>
+</body>
+</html>

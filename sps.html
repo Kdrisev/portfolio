@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>СПС — Личный сайт</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css-additions.css">
+</head>
+<body>
+<div class="page-frame">
+
+  <!-- NAV SECTION -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">my<span>.site</span></a>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" title="Переключить тему">🌙</button>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+      <label for="nav-toggle" class="nav-burger" aria-label="Открыть меню"><span></span></label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Хобби</a></li>
+        <li><a href="about.html">О себе</a></li>
+        <li><a href="sps.html" class="active">СПС</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- END NAV SECTION -->
+
+  <!-- HEADER SECTION -->
+  <header class="page-head">
+    <span class="kicker">СЛОЖНАЯ ПРОГРАММНАЯ СИСТЕМА</span>
+    <h1>Labs Tracker</h1>
+    <p>Учебное описание сложной системы: назначение, архитектура, компоненты и интерфейсы, технологический стек.</p>
+  </header>
+  <!-- END HEADER SECTION -->
+
+  <!-- MAIN SECTION -->
+  <main>
+
+    <!-- Назначение системы -->
+    <section id="purpose">
+      <h2>Назначение системы</h2>
+      <p>Labs Tracker — система учёта лабораторных работ: студенты сдают отчёты, преподаватель
+        проверяет и выставляет оценки, группа видит прогресс в реальном времени.</p>
+
+      <div class="grid auto">
+        <div class="card">
+          <span class="icon">🎯</span>
+          <h3>Назначение</h3>
+          <p>Автоматизация сдачи и проверки лабораторных работ учебной группы.</p>
+        </div>
+        <div class="card">
+          <span class="icon">👥</span>
+          <h3>Пользователи</h3>
+          <p>Студенты, преподаватели, староста группы с расширенными правами.</p>
+        </div>
+        <div class="card">
+          <span class="icon">🔑</span>
+          <h3>Роли</h3>
+          <p>Гость — просмотр; студент — сдача работ; преподаватель — проверка и оценки.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Архитектура: интерактивные слои -->
+    <section id="arch">
+      <h2>Архитектура</h2>
+      <p>Классическая трёхзвенная архитектура: клиент не содержит бизнес-логики, сервер обрабатывает
+        запросы, данные хранятся централизованно. Нажмите на слой, чтобы увидеть его ответственность
+        и интерфейсы.</p>
+
+      <div class="arch-flow" id="arch-flow">
+        <div class="arch-layer" data-layer="Клиент"
+             data-desc="Адаптивный веб-интерфейс: страницы на HTML/CSS с Grid и Flexbox, минимальный JavaScript. Серверу передаются только данные по REST API в формате JSON — вся бизнес-логика остаётся на сервере.">
+          <span class="icon">🖥</span>
+          <h3>Клиент</h3>
+          <p>Адаптивный веб-интерфейс: страницы на HTML/CSS с Grid и Flexbox, минимальный JavaScript.</p>
+        </div>
+
+        <div class="arch-arrow">⇄</div>
+
+        <div class="arch-layer" data-layer="Сервер"
+             data-desc="REST API на Python (Flask): приём и проверка работ, разграничение прав доступа по ролям, уведомления о дедлайнах. Единая точка бизнес-логики системы.">
+          <span class="icon">⚙️</span>
+          <h3>Сервер</h3>
+          <p>REST API: приём и проверка работ, разграничение прав доступа, уведомления о дедлайнах.</p>
+        </div>
+
+        <div class="arch-arrow">⇄</div>
+
+        <div class="arch-layer" data-layer="Данные"
+             data-desc="Реляционная БД PostgreSQL: пользователи, работы, оценки. Доступ к данным только через сервер, резервное копирование выполняется по расписанию.">
+          <span class="icon">🗄</span>
+          <h3>Данные</h3>
+          <p>Реляционная БД: пользователи, работы, оценки. Резервное копирование по расписанию.</p>
+        </div>
+      </div>
+
+      <div class="arch-details" id="arch-details" hidden>
+        <h3 id="arch-details-title"></h3>
+        <p id="arch-details-text"></p>
+      </div>
+    </section>
+
+    <!-- Компоненты и интерфейсы -->
+    <section id="components">
+      <h2>Компоненты и интерфейсы</h2>
+      <ul class="checklist">
+        <li><strong>Модуль аутентификации</strong> — вход по роли, сессии</li>
+        <li><strong>Модуль загрузки работ</strong> — приём файлов, проверка форматов и дедлайнов</li>
+        <li><strong>Модуль проверки</strong> — комментарии преподавателя, оценки, статусы</li>
+        <li><strong>Панель группы</strong> — сводный прогресс и дедлайны</li>
+      </ul>
+    </section>
+
+    <!-- Демо-форма с валидацией -->
+    <section id="demo">
+      <h2>Демо: сдать лабораторную работу</h2>
+      <p>Так выглядит форма «Модуля загрузки работ» из архитектуры системы. Попробуйте отправить
+        пустую форму — сработает валидация, а при успешной отправке появится подтверждение.</p>
+
+      <form class="demo-form" id="work-form" novalidate>
+        <h3>Новая работа</h3>
+
+        <label>Дисциплина:
+          <select id="wf-discipline" required>
+            <option value="">— выберите дисциплину —</option>
+            <option>Программирование на C++</option>
+            <option>Git и системы контроля версий</option>
+            <option>Docker и контейнеризация</option>
+            <option>HTML, CSS и адаптивная вёрстка</option>
+            <option>Базы данных</option>
+          </select>
+          <span class="error" data-error-for="wf-discipline"></span>
+        </label>
+
+        <label>Название лабораторной:
+          <input type="text" id="wf-title" placeholder="Например: Лаба №5 — Docker" required>
+          <span class="error" data-error-for="wf-title"></span>
+        </label>
+
+        <label>Отчёт (PDF):
+          <input type="file" id="wf-file" accept=".pdf" required>
+          <span class="file-name" id="wf-file-name"></span>
+          <span class="error" data-error-for="wf-file"></span>
+        </label>
+
+        <label>Комментарий преподавателю:
+          <textarea id="wf-comment" rows="3" placeholder="Необязательно"></textarea>
+        </label>
+
+        <label class="check-line">
+          <input type="checkbox" id="wf-agree" required>
+          <span>Подтверждаю, что работа выполнена самостоятельно</span>
+          <span class="error" data-error-for="wf-agree"></span>
+        </label>
+
+        <button class="btn-primary" type="submit">Отправить работу</button>
+        <p class="form-result" id="form-result" hidden></p>
+      </form>
+    </section>
+
+    <!-- Технологический стек -->
+    <section id="stack">
+      <h2>Технологический стек</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Слой</th><th>Технология</th><th>Назначение</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Фронтенд</td><td>HTML5, CSS3 (Grid, Flexbox), JavaScript</td><td>Адаптивный интерфейс</td></tr>
+            <tr><td>Бэкенд</td><td>Python, Flask</td><td>REST API, бизнес-логика</td></tr>
+            <tr><td>База данных</td><td>PostgreSQL</td><td>Хранение пользователей и работ</td></tr>
+            <tr><td>Инфраструктура</td><td>Git, Docker</td><td>Контроль версий и развёртывание</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Журнал сдач: живой поиск -->
+    <section id="journal">
+      <h2>Журнал сдач (пример)</h2>
+      <p>Статусы последних работ. Введите имя студента, название работы или статус — таблица
+        отфильтруется на лету.</p>
+
+      <input type="search" class="table-search" id="journal-search"
+             placeholder="Поиск по журналу: студент, работа или статус…">
+
+      <div class="table-wrap">
+        <table id="journal-table">
+          <thead>
+            <tr><th>Работа</th><th>Студент</th><th>Статус</th><th>Оценка</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Лаба №5 — Docker</td>
+              <td>Я</td>
+              <td><span class="badge ok">Принята</span></td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Лаба №6 — Формы и таблицы</td>
+              <td>Я</td>
+              <td><span class="badge proc">На проверке</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Лаба №4 — Git</td>
+              <td>Артем</td>
+              <td><span class="badge ok">Принята</span></td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Лаба №3 — C++</td>
+              <td>Стас</td>
+              <td><span class="badge alarm">Возвращена на доработку</span></td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="search-empty" id="journal-empty" hidden>Ничего не найдено — попробуйте другой запрос.</p>
+    </section>
+
+  </main>
+  <!-- END MAIN SECTION -->
+
+  <!-- FOOTER SECTION -->
+  <footer class="footer">
+    <p>Сделано с <span class="heart">❤</span> · Северокавказский федеральный университет</p>
+    <p class="clock-line">Сейчас: <span id="footer-clock">--:--:--</span></p>
+  </footer>
+  <!-- END FOOTER SECTION -->
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

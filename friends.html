@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Друзья — Личный сайт</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css-additions.css">
+</head>
+<body>
+<div class="page-frame">
+
+  <!-- NAV SECTION -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <div class="nav-logo">my<span>.site</span></div>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Меню"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Хобби</a></li>
+        <li><a href="about.html">О себе</a></li>
+        <li><a href="sps.html">СПС</a></li>
+      </ul>
+    <button type="button" id="theme-toggle" class="theme-toggle" title="Сменить тему" aria-label="Сменить тему">🌙</button>
+</div>
+  </nav>
+  <!-- END NAV SECTION -->
+
+  <!-- HEADER SECTION -->
+  <header class="page-head">
+    <span class="kicker">// друзья</span>
+    <h1>Три моих близких друга</h1>
+    <p>Мы учимся вместе — на одной паре, в одном потоке, в одной команде. Учёба стала заметно легче и веселее, когда есть эти трое рядом.</p>
+  </header>
+  <!-- END HEADER SECTION -->
+
+  <!-- MAIN SECTION -->
+  <main>
+    <h2>Мои друзья</h2>
+    <p>Мы вместе учимся в СКФУ: сидим на лекциях, делаем лабы и выбираем один столик в столовой.</p>
+
+    <!-- БАЗОВЫЙ УРОВЕНЬ: добавить друга по клику -->
+    <div class="add-friend">
+      <label for="friend-name" class="visually-hidden">Имя нового друга:</label>
+      <input type="text" id="friend-name" placeholder="Имя нового друга..." autocomplete="off">
+      <button type="button" id="add-friend-btn" class="btn-primary">Добавить друга</button>
+    </div>
+
+
+    <section class="friends-grid">
+      <article class="card">
+        <span class="icon">🧠</span>
+        <h3>Ярослав</h3>
+        <p>Наш главный «мозг» в математике. Если задача не решается — он её решит. Тихий, но всегда выручит с разбором темы перед контрольной.</p>
+      </article>
+      <article class="card">
+        <span class="icon">💻</span>
+        <h3>Артем</h3>
+        <p>Кодит быстрее, чем я успеваю прочитать условие задачи. Любит технику и всем составом ходим у него смотреть новые гаджеты.</p>
+      </article>
+      <article class="card">
+        <span class="icon">😄</span>
+        <h3>Стас</h3>
+        <p>Душа компании. С ним мы записались в секцию и часто выходим погулять после пар. Он же первый предложил мне попробовать страйкбол.</p>
+      </article>
+    </section>
+
+    <!-- Требование лабы: таблица -->
+    <h2>Кто за что отвечает в нашей команде</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Роли и сильные стороны</caption>
+        <thead>
+          <tr>
+            <th>Имя</th>
+            <th>Сильная сторона</th>
+            <th>Как помогает с учёбой</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ярослав</td>
+            <td>Математика</td>
+            <td>Разбирает с нами сложные задачи перед контрольными</td>
+          </tr>
+          <tr>
+            <td>Артем</td>
+            <td>Программирование</td>
+            <td>Помогает с кодом и настройкой окружения</td>
+          </tr>
+          <tr>
+            <td>Стас</td>
+            <td>Спорт и страйкбол</td>
+            <td>Организует отдых и выезды на игры</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Почему это работает</h2>
+    <p>Простое наблюдение: учиться втроём-вчетвером проще, чем одному.</p>
+    <section class="grid auto">
+      <article class="card">
+        <span class="icon">📚</span>
+        <h3>Учёба</h3>
+        <p>Объясняем друг другу сложные темы — по-настоящему понимаешь предмет, только когда рассказываешь его сам.</p>
+      </article>
+      <article class="card">
+        <span class="icon">🎯</span>
+        <h3>Мотивация</h3>
+        <p>Лень перед сессией побеждается просто: «разбираемся вместе» — и уже не хочется подвести остальных.</p>
+      </article>
+      <article class="card">
+        <span class="icon">⚡</span>
+        <h3>Отдых</h3>
+        <p>После пар — не только конспекты: спорт, игры и выезды помогают не выгорать.</p>
+      </article>
+    </section>
+  </main>
+  <!-- END MAIN SECTION -->
+
+  <!-- FOOTER SECTION -->
+  <footer class="footer">
+    Сделано с ❤ · Северокавказский федеральный университет
+    <p class="clock-line">Текущее время: <span id="clock">--:--:--</span></p>
+  </footer>
+  <!-- END FOOTER SECTION -->
+
+</div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хобби — Личный сайт</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css-additions.css">
+</head>
+<body>
+<div class="page-frame wide">
+
+  <!-- NAV SECTION -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <div class="nav-logo">my<span>.site</span></div>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Меню"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Хобби</a></li>
+        <li><a href="about.html">О себе</a></li>
+        <li><a href="sps.html">СПС</a></li>
+      </ul>
+    <button type="button" id="theme-toggle" class="theme-toggle" title="Сменить тему" aria-label="Сменить тему">🌙</button>
+</div>
+  </nav>
+  <!-- END NAV SECTION -->
+
+  <!-- HEADER SECTION -->
+  <header class="page-head">
+    <span class="kicker">// хобби</span>
+    <h1>Моё главное увлечение — страйкбол</h1>
+    <p>Тактика, команда, адреналин и живое общение вместо экрана. Плюс ещё несколько интересов, которые заполняют остальное время.</p>
+  </header>
+  <!-- END HEADER SECTION -->
+
+  <!-- ASIDE LEFT SECTION -->
+  <aside class="left">
+    <div class="card">
+      <h3>Содержание</h3>
+      <ul>
+        <li><a href="#airsoft">Страйкбол</a></li>
+        <li><a href="#safety">Правила безопасности</a></li>
+        <li><a href="#other">Другие увлечения</a></li>
+      </ul>
+    </div>
+  </aside>
+  <!-- END ASIDE LEFT SECTION -->
+
+  <!-- MAIN SECTION -->
+  <main>
+    <section id="airsoft">
+      <h2>Страйкбол</h2>
+      <p>Командная военно-тактическая игра с репликами стрелкового оружия, стреляющими пластиковыми шариками. Для меня это не просто развлечение — это спорт, стратегия и дружба в одном флаконе.</p>
+
+      <!-- БАЗОВЫЙ УРОВЕНЬ: галерея + СРЕДНИЙ УРОВЕНЬ: слайдер «Вперёд/Назад» -->
+      <div class="gallery" id="gallery">
+        <div class="gallery-stage">
+          <img id="gallery-img" src="assets/gallery-1.jpg" alt="Страйкбол — фото 1">
+        </div>
+        <div class="gallery-controls">
+          <button type="button" id="gallery-prev">← Назад</button>
+          <span id="gallery-counter">1 / 4</span>
+          <button type="button" id="gallery-next">Вперёд →</button>
+        </div>
+      </div>
+
+
+      <div class="grid auto">
+        <article class="card">
+          <span class="icon">🦵</span>
+          <h3>Почему страйкбол</h3>
+          <p>Здесь важна не физическая сила, а слаженность команды, тактика и дисциплина. Каждая игра — новая задача, которую нужно решить вместе с отрядом.</p>
+        </article>
+        <article class="card">
+          <span class="icon">⚔️</span>
+          <h3>Любимые сценарии</h3>
+          <p>Захват точки, конвой, штурм здания. Особенно нравятся длительные сценарные игры на полдня — там раскрывается вся командная работа.</p>
+        </article>
+        <article class="card">
+          <span class="icon">⚙️</span>
+          <h3>Снаряжение</h3>
+          <p>Привод, запасные магазины, аккумулятор, разгрузка, балаклава и хорошие перчатки. Снаряжение собираю постепенно — это часть увлечения.</p>
+        </article>
+        <article class="card">
+          <span class="icon">🧩</span>
+          <h3>Роль в команде</h3>
+          <p>Люблю позицию штурмовика: быстро двигаться, прикрывать напарников, брать точку. Но при необходимости легко перехожу в поддержку.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="safety">
+      <h2>Правила безопасности, которых я держусь</h2>
+      <p>В страйкболе безопасность — не формальность, а база. Без этого игра не имеет смысла.</p>
+      <ul class="checklist">
+        <li>Защитные очки — всегда и везде, даже на тренировке</li>
+        <li>Полные задержания огня при приближении к «нейтралу»</li>
+        <li>Честное признание попаданий — «попал — значит убит»</li>
+        <li>Проверка скорости шаров на хронографе перед игрой</li>
+      </ul>
+    </section>
+
+    <!-- Требование лабы: таблица -->
+    <section id="other">
+      <h2>Другие увлечения</h2>
+      <p>Когда не на полигоне и не за лабами.</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Увлечения и время на них</caption>
+          <thead>
+            <tr>
+              <th>Увлечение</th>
+              <th>Что делаю</th>
+              <th>Частота</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Программирование</td>
+              <td>Разбираюсь в новых инструментах, делаю учебные проекты</td>
+              <td>Почти каждый день</td>
+            </tr>
+            <tr>
+              <td>Видеоигры</td>
+              <td>Тактические шутеры и стратегии</td>
+              <td>По выходным</td>
+            </tr>
+            <tr>
+              <td>Музыка</td>
+              <td>Плейлист на дорогу до пар и обратно</td>
+              <td>Каждый день</td>
+            </tr>
+            <tr>
+              <td>Спорт</td>
+              <td>Секция вместе со Стасом</td>
+              <td>2 раза в неделю</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <!-- END MAIN SECTION -->
+
+  <!-- ASIDE RIGHT SECTION -->
+  <aside class="right">
+    <div class="card">
+      <h3>Кстати</h3>
+      <p>Я позвал Стаса в страйкбол — теперь выезжаем всем составом в выходные.</p>
+      <p>Снаряжение собираю постепенно: сначала очки и разгрузка, потом привод и магазины.</p>
+    </div>
+  </aside>
+  <!-- END ASIDE RIGHT SECTION -->
+
+  <!-- FOOTER SECTION -->
+  <footer class="footer">
+    Сделано с ❤ · Северокавказский федеральный университет
+    <p class="clock-line">Текущее время: <span id="clock">--:--:--</span></p>
+  </footer>
+  <!-- END FOOTER SECTION -->
+
+</div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная — Личный сайт</title>
+    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css-additions.css">
+</head>
+<body>
+<div class="page-frame">
+
+    <!-- NAV SECTION -->
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <div class="nav-logo">my.<span>site</span></div>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-burger" aria-label="Открыть меню">
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="group.html">Группа</a></li>
+                <li><a href="friends.html">Друзья</a></li>
+                <li><a href="hobby.html">Хобби</a></li>
+                <li><a href="about.html">О себе</a></li>
+                <li><a href="sps.html">СПС</a></li>
+            </ul>
+        <button type="button" id="theme-toggle" class="theme-toggle" title="Сменить тему" aria-label="Сменить тему">🌙</button>
+</div>
+    </nav>
+    <!-- END NAV SECTION -->
+
+    <!-- HEADER SECTION -->
+    <header class="page-head">
+        <p class="kicker">// главная</p>
+        <h1>Личный сайт студента СКФУ</h1>
+        <p>Добро пожаловать! Здесь — коротко обо мне, моих друзьях, группе и увлечениях.</p>
+        <p class="head-cta"><a class="btn-primary" href="#sections">Начать знакомство →</a></p>
+        <p id="greeting" class="greeting" hidden></p>
+    </header>
+    <!-- END HEADER SECTION -->
+
+    <!-- MAIN SECTION -->
+    <main>
+        <section id="sections">
+            <h2>Что есть на сайте</h2>
+            <p class="section-lead">Коротко о каждом разделе — выбирайте, куда зайти.</p>
+
+            <div class="grid auto">
+                <article class="card" id="about-card">
+                    <span class="icon">🧊</span>
+                    <h3>О себе</h3>
+                    <p>Учёба в СКФУ, характер и планы на будущее.</p>
+                    <a href="about.html" class="more">Перейти →</a>
+                </article>
+
+                <article class="card" id="hobby-card">
+                    <span class="icon">🪑</span>
+                    <h3>Хобби</h3>
+                    <p>Страйкбол, программирование, видеоигры и музыка.</p>
+                    <a href="hobby.html" class="more">Перейти →</a>
+                </article>
+
+                <article class="card" id="friends-card">
+                    <span class="icon">🧠</span>
+                    <h3>Друзья</h3>
+                    <p>Трое близких друзей, с которыми учиться проще и веселее.</p>
+                    <a href="friends.html" class="more">Перейти →</a>
+                </article>
+
+                <article class="card" id="group-card">
+                    <span class="icon">🏫</span>
+                    <h3>Группа</h3>
+                    <p>Моя студенческая команда ПИЖ-б-о-26-2 и дисциплины.</p>
+                    <a href="group.html" class="more">Перейти →</a>
+                </article>
+
+                <article class="card" id="sps-card">
+                    <span class="icon">🛠</span>
+                    <h3>СПС</h3>
+                    <p>Описание сложной программной системы: архитектура и стек.</p>
+                    <a href="sps.html" class="more">Перейти →</a>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- ПОВЫШЕННЫЙ УРОВЕНЬ: To-Do список с сохранением задач -->
+        <section class="card todo-card">
+            <h2>Мои задачи</h2>
+            <p class="section-lead">Мини-планировщик: кликните по задаче, чтобы отметить её выполненной. Список сохраняется даже после перезагрузки страницы.</p>
+            <form id="todo-form" class="todo-form">
+                <label for="todo-input" class="visually-hidden">Новая задача:</label>
+                <input type="text" id="todo-input" placeholder="Новая задача..." autocomplete="off">
+                <button type="submit" class="btn-primary">Добавить</button>
+            </form>
+            <ul id="todo-list" class="todo-list"></ul>
+            <p class="todo-hint">Отметьте выполненные задачи и нажмите
+                <button type="button" id="todo-clear" class="btn-secondary">Очистить выполненные</button>
+            </p>
+        </section>
+
+        <section class="newsletter card">
+            <h2>Подписка на новости сайта</h2>
+            <p>Оставьте email — пришлю уведомление о новых лабах и записях.</p>
+
+            <!-- FORM SECTION -->
+            <form class="subscribe-form" action="#" method="post">
+                <label for="email" class="visually-hidden">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Email:" class="email-input" required>
+                <button type="submit" class="btn-primary">Подписаться</button>
+            </form>
+            <!-- END FORM SECTION -->
+        </section>
+    </main>
+    <!-- END MAIN SECTION -->
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        Сделано с <span class="heart">❤</span> · Северокавказский федеральный университет
+      <p class="clock-line">Текущее время: <span id="clock">--:--:--</span></p>
+  </footer>
+    <!-- END FOOTER SECTION -->
+
+</div>
+  <script src="script.js"></script>
+</body>
+</html>

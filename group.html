@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Группа — Личный сайт</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css-additions.css">
+</head>
+<body>
+<div class="page-frame">
+
+  <!-- NAV SECTION -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <div class="nav-logo">my<span>.site</span></div>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Меню"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Хобби</a></li>
+        <li><a href="about.html">О себе</a></li>
+        <li><a href="sps.html">СПС</a></li>
+      </ul>
+    <button type="button" id="theme-toggle" class="theme-toggle" title="Сменить тему" aria-label="Сменить тему">🌙</button>
+</div>
+  </nav>
+  <!-- END NAV SECTION -->
+
+  <!-- HEADER SECTION -->
+  <header class="page-head">
+    <span class="kicker">// группа</span>
+    <h1>Моя студенческая команда</h1>
+    <p>Я учусь в Северокавказском федеральном университете (СКФУ) в группе ПИЖ-б-о-26-2. Вместе с одногруппниками мы осваиваем специальность, готовим лабы и проекты.</p>
+  </header>
+  <!-- END HEADER SECTION -->
+
+  <!-- MAIN SECTION -->
+  <main>
+    <h2>Как проходит учёба</h2>
+    <p>Обычный студенческий ритм: лекции, лабораторные и подготовка к сессии.</p>
+    <ul class="checklist">
+      <li>Лекции по профильным дисциплинам — два раза в неделю</li>
+      <li>Лабораторные и практические работы в паре или командой</li>
+      <li>Курсовые проекты и защита перед группой</li>
+      <li>Подготовка к сессии — конспекты и совместные разборы</li>
+    </ul>
+
+    <!-- Требование лабы: таблица -->
+    <h2>Дисциплины семестра</h2>
+    <div class="table-filter">
+      <label for="table-search" class="visually-hidden">Поиск по дисциплинам:</label>
+      <input type="search" id="table-search" placeholder="Поиск по дисциплинам...">
+    </div>
+    <div class="table-wrap" id="disciplines-table">
+      <table>
+        <caption>Основные предметы</caption>
+        <thead>
+          <tr>
+            <th>Дисциплина</th>
+            <th>Формат</th>
+            <th>Что даёт</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Математика</td>
+            <td>Лекции + семинары</td>
+            <td>База для всех технических предметов</td>
+          </tr>
+          <tr>
+            <td>Программирование</td>
+            <td>Лабораторные</td>
+            <td>Практика написания кода</td>
+          </tr>
+          <tr>
+            <td>Информатика</td>
+            <td>Практика</td>
+            <td>Работа с инструментами разработки</td>
+          </tr>
+          <tr>
+            <td>Иностранный язык</td>
+            <td>Семинары</td>
+            <td>Чтение документации на английском</td>
+          </tr>
+          <tr>
+            <td>Физкультура</td>
+            <td>Секции</td>
+            <td>Разрядка после учёбы</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Требование лабы: таблица с объединением ячеек -->
+    <h2>Примерное расписание недели</h2>
+    <button type="button" id="schedule-toggle" class="btn-secondary">Скрыть расписание</button>
+    <div class="table-wrap" id="schedule-table">
+      <table>
+        <caption>Понедельник — среда (пример)</caption>
+        <thead>
+          <tr>
+            <th>День</th>
+            <th>Время</th>
+            <th>Предмет</th>
+            <th>Формат</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2">Понедельник</td>
+            <td>09:00–10:30</td>
+            <td>Математика</td>
+            <td>Лекция</td>
+          </tr>
+          <tr>
+            <td>10:45–12:15</td>
+            <td>Программирование</td>
+            <td>Лабораторная</td>
+          </tr>
+          <tr>
+            <td rowspan="2">Вторник</td>
+            <td>09:00–10:30</td>
+            <td>Информатика</td>
+            <td>Практика</td>
+          </tr>
+          <tr>
+            <td>10:45–12:15</td>
+            <td>Иностранный язык</td>
+            <td>Семинар</td>
+          </tr>
+          <tr>
+            <td>Среда</td>
+            <td>09:00–10:30</td>
+            <td>Физкультура</td>
+            <td>Секция</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">Полное расписание — в общем чате группы</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <!-- ПОВЫШЕННЫЙ УРОВЕНЬ: интерактивная карта с метками и координатами -->
+    <section class="card map-card">
+      <h2>Карта кампуса</h2>
+      <p>Схема основных мест учёбы. Кликните по метке — увидите название и координаты.</p>
+      <div class="map" id="campus-map" role="img" aria-label="Схема кампуса СКФУ">
+        <button type="button" class="map-marker" style="--x: 22%; --y: 30%"
+                data-name="Главный корпус СКФУ" data-coords="45.0355° N, 41.9800° E">📍</button>
+        <button type="button" class="map-marker" style="--x: 55%; --y: 22%"
+                data-name="Институт ИТ (учебный корпус)" data-coords="45.0380° N, 41.9855° E">📍</button>
+        <button type="button" class="map-marker" style="--x: 74%; --y: 48%"
+                data-name="Библиотека" data-coords="45.0362° N, 41.9902° E">📍</button>
+        <button type="button" class="map-marker" style="--x: 40%; --y: 66%"
+                data-name="Столовая" data-coords="45.0341° N, 41.9830° E">📍</button>
+        <button type="button" class="map-marker" style="--x: 15%; --y: 74%"
+                data-name="Спорткомплекс" data-coords="45.0328° N, 41.9765° E">📍</button>
+      </div>
+      <p id="map-info">Кликните по метке на карте, чтобы узнать место.</p>
+    </section>
+
+    <h2>Правила нашей группы</h2>
+    <section class="grid auto">
+      <article class="card">
+        <span class="icon">📋</span>
+        <h3>Общие конспекты</h3>
+        <p>Все материалы и конспекты складываем в общий чат — никто не остаётся без заметок.</p>
+      </article>
+      <article class="card">
+        <span class="icon">🤝</span>
+        <h3>Взаимовыручка</h3>
+        <p>Если не понял тему — разбираем вместе, а не молчим до сессии.</p>
+      </article>
+      <article class="card">
+        <span class="icon">⏰</span>
+        <h3>Дедлайны</h3>
+        <p>Стараемся сдавать работы вовремя, а не в ночь перед сдачей.</p>
+      </article>
+    </section>
+  </main>
+  <!-- END MAIN SECTION -->
+
+  <!-- FOOTER SECTION -->
+  <footer class="footer">
+    Сделано с ❤ · Северокавказский федеральный университет
+    <p class="clock-line">Текущее время: <span id="clock">--:--:--</span></p>
+  </footer>
+  <!-- END FOOTER SECTION -->
+
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
